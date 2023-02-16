@@ -8,7 +8,7 @@
 ## Analyse
 * [Cahier des charges](Cahier-des-charges)
 * [Spécifications détaillées](Spécifications-détaillées)
-* <a href="" target="_blank">Planning Gantt</a>
+* [EternalKingdoom_Gantt.pdf](https://github.com/AlexandreBesia/Eternal-Kingdoom/files/10757341/EternalKingdoom_Gantt.pdf)
 
 ## Conception
 * [Maquette](Maquette)
@@ -27,6 +27,6 @@
 * <a href="" target="_blank">Exécutable final</a>
 * <a href="uploads/8c6423b99c0c58bb0e446d08376499e7/EternalKingdoom_Rapport.pdf" target="_blank">Rapport final</a>
 
-
+![logo_HE_ARC](https://user-images.githubusercontent.com/114054413/219406226-1e0fcb8d-cdd2-485e-a4f4-20928d3f6fc2.png)
 
 *Haute-École Arc (All rights reserved)*
