@@ -13,7 +13,7 @@
 ## Conception
 * [Maquette](Maquette)
 * [Schéma de classe](Schéma-de-classe)
-* [Use Cases](Use Cases)
+* [Use Cases](Use-Cases)
 * [Schémas](Schemas)
 
 ## Réalisation
