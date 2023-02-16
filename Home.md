@@ -17,15 +17,15 @@
 * [Schémas](Schemas)
 
 ## Réalisation
-* <a href="" target="_blank">Manuel utilisateur</a>
-* <a href="" target="_blank">Manuel développeur</a>
-* <a href="" target="_blank">Limitations et perspectives</a>
+* <a href="" target="_blank">Manuel utilisateur</a> TO ADD
+* <a href="" target="_blank">Manuel développeur</a> TO ADD
+* <a href="" target="_blank">Limitations et perspectives</a> TO ADD
 
 ## Délivrables
-* <a href="" target="_blank">Slides</a>
+* <a href="" target="_blank">Slides</a> TO ADD
 * <a href="https://youtu.be/79PIC7CKjjM" target="_blank">Vidéo de démonstration</a>
-* <a href="" target="_blank">Exécutable final</a>
-* <a href="uploads/8c6423b99c0c58bb0e446d08376499e7/EternalKingdoom_Rapport.pdf" target="_blank">Rapport final</a>
+* <a href="https://www.dropbox.com/s/h8j65dl0r69ja66/Release.zip?dl=0" target="_blank">Exécutable final</a>
+* <a href="" target="_blank">Rapport final</a> TO ADD
 
 ![logo_HE_ARC](https://user-images.githubusercontent.com/114054413/219406226-1e0fcb8d-cdd2-485e-a4f4-20928d3f6fc2.png)
 
